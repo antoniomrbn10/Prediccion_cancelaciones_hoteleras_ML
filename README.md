@@ -1,6 +1,6 @@
 # 🏨 Predicción de cancelación de reservas hoteleras
 
-Caso práctico de Machine Learning · Máster en Data Science & IA (Evolve Academy)
+Caso práctico de Machine Learning · 
 
 Modelo de clasificación que estima, **en el momento de la reserva**, la probabilidad de que esa reserva se cancele. El objetivo es dar al equipo de Revenue Management una herramienta para activar acciones preventivas: upgrades con descuento, depósito no reembolsable selectivo o ajuste de la política de overbooking.
 
